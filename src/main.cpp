@@ -53,6 +53,7 @@ void Usage()
         "  --no-resampler-filter\n"
         "                 write the waves as the game decodes them, without the\n"
         "                 low-pass that matches the console's resampler\n";
+    text += frame::kFixDriverBugsHelp;
     text += frame::kListQuietVersionHelp;
 
     std::puts(text.c_str());

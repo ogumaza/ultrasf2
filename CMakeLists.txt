@@ -3,7 +3,7 @@
 cmake_minimum_required(VERSION 3.20)
 # ultrasf2 --version reports this version. The file properties of the Windows program and the Info.plist of the macOS
 # app show it too.
-project(ultrasf2 VERSION 1.3.0 LANGUAGES CXX)
+project(ultrasf2 VERSION 1.4.0 LANGUAGES CXX)
 
 # The submodules: seqlib writes the MIDI, SoundFont and SFZ files. ultralib contains the conversion of the Nintendo
 # 64's sound data (ultralib::sequence_export_n64). ntdlib contains the converters' command-line frame
